@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Dancing+Script:wght@400;600&family=Poppins:wght@300;400;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-josefin: 'Josefin Sans', sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-dancing: 'Dancing Script', cursive;
+}
