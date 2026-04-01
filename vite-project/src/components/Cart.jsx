@@ -11,7 +11,7 @@ const Cart = () => {
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed top-[15px] md:top-[30px] right-[15px] md:right-[30px] z-30 flex items-center gap-2 bg-[#124848] hover:bg-[#0d3535] text-white px-3 md:px-4 py-2 md:py-3 rounded-[8px] md:rounded-[10px] font-semibold transition shadow-lg text-sm md:text-base"
+        className="fixed top-[15px] md:top-[30px] right-[15px] md:right-[30px] z-30 flex items-center gap-2 bg-[#124848] hover:bg-[#0d3535] text-white px-3 md:px-4 py-2 md:py-3 rounded-[8px] md:rounded-[30px] font-semibold transition shadow-lg text-sm md:text-base md:mt-[20px] md:mr-[40px]"
       >
         <span>🛒</span>
         {totalItems > 0 && (

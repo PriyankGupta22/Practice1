@@ -23,13 +23,13 @@ const Navbar = () => {
   }, [nav])
 
   return (
-    <div className="w-screen h-auto md:h-[150px] flex flex-col md:flex-row justify-center items-center gap-3 md:gap-[160px] py-3 md:py-0">
+    <div className="w-screen h-auto md:h-[150px] flex flex-col md:flex-row justify-center items-center gap-3 md:gap-[160px] py-3 md:py-0 relative">
 
-      <div className="w-full md:w-[230px] h-auto md:h-[60px] flex justify-center md:justify-center items-center gap-4 md:gap-[100px] font-josefin text-[#2a4b4b] px-4">
+      <div className="w-full md:w-[230px] h-auto md:h-[60px] flex justify-center md:justify-center items-center gap-4 md:gap-[100px] font-josefin text-[#2a4b4b] px-4 md:left-[125px] absolute">
         <span className="font-black text-2xl md:text-[30px]">Nutri Scan</span>
       </div>
 
-      <div className="w-full md:w-[384px] h-14 md:h-[60px] border border-black/10 flex items-center justify-center gap-2 md:gap-[20px] rounded-[30px] text-[#2a4b4b] font-josefin md:mr-[80px] font-semibold relative z-2 px-2">
+      <div className="w-full md:w-[384px] h-14 md:h-[60px] border border-black/10 flex items-center justify-center gap-2 md:gap-[20px] rounded-[30px] text-[#2a4b4b] font-josefin md:mr-[80px] font-semibold relative z-2 px-2 md:left-[50px] absolute">
         <div ref={navRef} className="w-24 md:w-[110px] h-10 md:h-[48px] rounded-[24px] absolute left-1 md:left-[5px] -z-1 bg-[#e3ecec]"></div>
         {navItems.map((item, index) => (
           <div 

@@ -157,12 +157,9 @@ const ProductDetails = ({ product, onClose }) => {
                 >
                   {addedToCart ? '✓ Added to Cart' : 'Add to Cart'}
                 </button>
-
               </div>
-
             </div>
           </div>
-
         </div>
       </div>
     </>

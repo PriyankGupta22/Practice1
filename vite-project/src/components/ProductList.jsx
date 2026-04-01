@@ -12,7 +12,7 @@ const InitialProducts = ({itemList, currentPage, itemsPerPage, totalPages, onPag
   const paginatedItems = itemList?.slice(startIdx, endIdx)
 
   return (
-    <div className="relative pt-[220px] md:pt-[240px] pb-20 px-4 sm:px-6 md:px-0">
+    <div className="relative pt-4 md:pt-6 pb-20 px-4 sm:px-6 md:px-0">
       <div className="w-full sm:max-w-full md:w-[1100px] md:mx-auto md:ml-[155px]">
         <div className="flex flex-col gap-3 sm:gap-4 md:gap-5">
           {paginatedItems?.map((prod, index) => (
@@ -75,7 +75,7 @@ const ProductList = () => {
   const [selectedProduct, setSelectedProduct] = useState(null)
   const itemsPerPage = 8
 
-  const categories = ["Electronics", "Fashion", "Grocery", "Books"]
+  const categories = ["beverages", "dairy", "snacks"]
   const sortOptions = ["A-Z", "Z-A", "Nutrition Score"]
 
   const getSortedItems = (items) => {
@@ -123,7 +123,6 @@ const ProductList = () => {
   console.log(itemList)
 }, [itemList])
 
-  // Reset to page 1 when filters change
   useEffect(() => {
     setCurrentPage(1)
   }, [item, category, barcode, sort])
