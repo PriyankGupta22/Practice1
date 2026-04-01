@@ -1,16 +1,56 @@
-# React + Vite
+# Product List Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Simple e-commerce app built with React + Vite. Users can search products, filter by category, sort by name/nutrition, and add items to cart.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search products by name
+- Filter by category (dairy, snacks, chocolate)
+- Sort options (A-Z, Z-A, Nutrition Score)
+- Pagination (8 products per page)
+- Add to cart functionality
+- Responsive design (mobile, tablet, desktop)
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React**: UI components and state management
+- **Vite**: Fast build tool and dev server
+- **Tailwind CSS**: Responsive styling with utility classes
+- **Axios**: Fetching data from Open Food Facts API
+- **Context API**: Global cart state management
 
-## Expanding the ESLint configuration
+## Main Components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **ProductList**: Main component handling search, filter, sort, pagination
+- **ProductCard**: Displays individual product with add to cart button
+- **Cart**: Shopping cart showing items with quantity and price
+- **CartContext**: Global state for cart management
+- **Navbar, Footer, About**: Navigation and UI components
+
+## How It Works
+
+1. App fetches products from API when loaded
+2. User can search/filter/sort products
+3. Products paginated into pages of 8
+4. Clicking product shows details
+5. Add to cart updates global cart state via Context API
+6. Cart accessible from any component
+
+## Time Taken
+
+**2-3 hours** total:
+- Components setup (30 mins)
+- Search/Filter (45 mins)
+- Sorting/Pagination (30 mins)
+- Cart with Context API (30 mins)
+- Styling & Responsive (30 mins)
+- Testing/Fixes (15 mins)
+
+## How to Run
+
+```
+npm install
+npm run dev
+```
+
+Open http://localhost:5173 in browser
